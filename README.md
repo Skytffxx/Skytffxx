@@ -38,7 +38,7 @@ Both projects are private for now.
 - **Databases**: MySQL, MongoDB
 - **Tools**: Git, Docker, VS Code
 
-<p><img src="https://github-readme-stats.vercel.app/api?username=Skytffxx&show_icons=true&hide_border=true&bg_color=00000000&title_color=7f9a42&icon_color=d99a12&text_color=8b949e" alt="GitHub stats of Skytffxx"></p>
+<p><img src="assets/stats.svg" width="100%" alt="My GitHub year as a field of moss: contributions, stars, commits, pull requests, issues and followers."></p>
 
 ## Say hello
 
